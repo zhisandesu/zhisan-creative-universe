@@ -12,6 +12,14 @@ This is the public showcase repository for `zhisan.site`. It documents the exper
 | --- | --- |
 | ![Choose between ELARA and VELSHA](media/screenshots/assistant-choice.png) | ![ELARA welcomes the visitor](media/screenshots/elara-guide.png) |
 
+## Latest field note
+
+[**001 — Two Voices, One Archive**](notes/001-two-voices-one-archive.md)
+
+I gave a personal website two personalities, then let visitors choose how they enter. The first public field note explains why ELARA and VELSHA are part of the navigation—not decorative chatbots.
+
+![Field Note 001 cover](media/launch-01/card-01.png)
+
 ## 中文简介
 
 `zhisan.site` 不是传统作品集。访客先选择 ELARA 或 VELSHA，再由角色带领进入音乐、小说和创作档案。
