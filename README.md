@@ -20,11 +20,19 @@ This is the public showcase repository for `zhisan.site`. It documents the exper
 
 ## Latest field note
 
-[**001 — Two Voices, One Archive**](notes/001-two-voices-one-archive.md)
+[**002 — Three Interfaces, One World**](notes/002-three-interfaces-one-world.md)
 
-I gave a personal website two personalities, then let visitors choose how they enter. The expanded first field note follows that guide into the record-player music archive, the spatial fiction shelf, and two short motion studies.
+Three short interface films show how the same world changes form: an assistant speaks in character, a record becomes a music archive, and a novel chapter opens into a rotatable 3D object.
 
-![Field Note 001 cover](media/launch-01/card-01.png)
+![Field Note 002 — assistant voice interaction](media/video/interface-story-01-assistant-voice-poster.jpg)
+
+### Interface stories
+
+| Assistant voice interaction | Music archive | Novel and 3D archive |
+| --- | --- | --- |
+| [![Watch ELARA answer with synchronized text, motion, and generated voice](media/video/interface-story-01-assistant-voice-poster.jpg)](media/video/interface-story-01-assistant-voice.mp4) | [![Watch a record enter the turntable and reveal the full music archive](media/video/interface-story-02-music-archive-poster.jpg)](media/video/interface-story-02-music-archive.mp4) | [![Watch The Last Leaf open from a 3D book into reading and a rotatable chapter object](media/video/interface-story-03-novel-3d-poster.jpg)](media/video/interface-story-03-novel-3d.mp4) |
+
+Each film is a 21–30 second live interface capture with an editorial 3:4 presentation layer. Click a preview to watch the MP4.
 
 ### Motion studies
 
