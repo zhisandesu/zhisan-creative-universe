@@ -12,13 +12,27 @@ This is the public showcase repository for `zhisan.site`. It documents the exper
 | --- | --- |
 | ![Choose between ELARA and VELSHA](media/screenshots/assistant-choice.png) | ![ELARA welcomes the visitor](media/screenshots/elara-guide.png) |
 
+| Music as a record archive | Fiction as a spatial archive |
+| --- | --- |
+| ![A record-player interface for the music archive](media/screenshots/music-selector.png) | ![A three-dimensional book entrance for The Last Leaf](media/screenshots/novel-archive.png) |
+
+![The About page turns typography and pointer movement into a living field](media/screenshots/about-particle-field.png)
+
 ## Latest field note
 
 [**001 — Two Voices, One Archive**](notes/001-two-voices-one-archive.md)
 
-I gave a personal website two personalities, then let visitors choose how they enter. The first public field note explains why ELARA and VELSHA are part of the navigation—not decorative chatbots.
+I gave a personal website two personalities, then let visitors choose how they enter. The expanded first field note follows that guide into the record-player music archive, the spatial fiction shelf, and two short motion studies.
 
 ![Field Note 001 cover](media/launch-01/card-01.png)
+
+### Motion studies
+
+| About / responsive field | Assistant-guided navigation |
+| --- | --- |
+| [![Watch the About page respond to pointer movement](media/video/about-particle-field-poster.png)](media/video/about-particle-field.mp4) | [![Watch ELARA guide a visitor to the fiction archive](media/video/assistant-guided-navigation-poster.png)](media/video/assistant-guided-navigation.mp4) |
+
+Click either preview to watch the MP4.
 
 ## 中文简介
 
@@ -30,7 +44,7 @@ I gave a personal website two personalities, then let visitors choose how they e
 - **原创音乐**：虚拟歌手 Blanche 的歌曲、歌词、封面和影像。
 - **暗黑幻想小说**：《最后的落叶》的章节、场景和三维道具。
 
-这个仓库将持续发布功能演示、设计复盘、架构说明和版本记录。生产源码、接口配置、角色模型、完整音乐与小说正文不在公开范围内。
+这个仓库将持续发布界面演示、交互短片、设计复盘、架构说明和版本记录。生产源码、接口配置、原始素材、角色模型、完整音乐与小说正文不在公开范围内。
 
 ## Signature experiences
 
