@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0 — 2026-07-28
+
+- Expanded Field Note 001 with the music, fiction, and responsive About experiences.
+- Added approved screenshots of the record-player music selector, spatial fiction shelf, and living typography field.
+- Added short recordings of the About interaction and assistant-guided navigation.
+- Expanded the social visual story from four cards to seven.
+- Reaffirmed that production source, private configuration, raw assets, complete music, and full fiction remain outside the public repository.
+
 ## 0.2.0 — 2026-07-28
 
 - Published Field Note 001: *Two Voices, One Archive*.
