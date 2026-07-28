@@ -1,0 +1,42 @@
+name: Experience feedback
+description: Report a problem or suggest an improvement to the public experience.
+title: "[Experience] "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for visiting. Please describe what you saw without including private information or credentials.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Guide selection
+        - Guide conversation
+        - Music archive
+        - Fiction archive
+        - Creative index
+        - Loading or performance
+        - Accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What happened?
+      description: Tell us what you expected and what you observed.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: "Example: Chrome 140 on Windows 11"
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or recording
+      description: Attach media if it helps explain the issue.
