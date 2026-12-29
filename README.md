@@ -1,6 +1,6 @@
 # ZHISAN — Interactive Creative Universe
 
-> An AI-guided personal website where original music, dark-fantasy fiction, and cinematic web experiments share one world.
+> A personal website that opens onto a desktop. Pick a game, browse the music collection or ask Velsha to take you somewhere.
 
 [Enter the live experience](https://zhisan.site/)
 
@@ -8,9 +8,9 @@ This is the public showcase repository for `zhisan.site`. It documents the exper
 
 ## Preview
 
-| Choose a guide | Enter the archive |
+| The desktop today | Earlier guide interface |
 | --- | --- |
-| ![Choose between ELARA and VELSHA](media/screenshots/assistant-choice.png) | ![ELARA welcomes the visitor](media/screenshots/elara-guide.png) |
+| ![Desktop with games, a music player and Velsha](media/screenshots/desktop-guest.webp) | ![ELARA welcomes the visitor](media/screenshots/elara-guide.png) |
 
 | Music as a record archive | Fiction as a spatial archive |
 | --- | --- |
@@ -36,11 +36,11 @@ Click either preview to watch the MP4.
 
 ## 中文简介
 
-`zhisan.site` 不是传统作品集。访客先选择 ELARA 或 VELSHA，再由角色带领进入音乐、小说和创作档案。
+我把个人网站做成了电脑桌面。想玩游戏，双击桌面的图标。想听歌，去播放器里翻唱片。找不到入口，问问左下角的维尔莎。
 
-网站目前包含三条相互连接的内容线：
+这里也保留了早期版本的交互记录。
 
-- **AI 向导**：两位性格与表现方式不同的引路人。
+- **AI 向导**　早期版本可以在 ELARA 和 VELSHA 之间选择，当前桌面由维尔莎带路。
 - **原创音乐**：虚拟歌手 Blanche 的歌曲、歌词、封面和影像。
 - **暗黑幻想小说**：《最后的落叶》的章节、场景和三维道具。
 
@@ -50,7 +50,7 @@ Click either preview to watch the MP4.
 
 ### Choose your guide
 
-ELARA and VELSHA create two distinct entrances into the same creative archive. The guide becomes part of the interface rather than a decorative chatbot.
+In the earlier version, visitors could [choose between ELARA and VELSHA](media/screenshots/assistant-choice.png). The current desktop opens directly, with Velsha in the lower left.
 
 ### Listen inside the world
 
